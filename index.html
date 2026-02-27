@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest of the Sticker Knight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="vignette"></div>
+    <div class="scanlines"></div>
+
+    <div id="loading-screen">
+        <div class="loader-box">
+            <h2 class="retro-text">ENTERING DUNGEON...</h2>
+            <div class="load-bar">
+                <div id="load-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="progress-bar"></div>
+
+    <div id="hud">
+        <div class="hud-stat">SYS_RES: <span id="res-val" class="gold-text">0x0</span></div>
+        <div class="hud-stat">CLASS: <span id="dev-label" class="gold-text">---</span></div>
+    </div>
+
+    <div id="boss-alert" class="hidden">⚠️ BOSS APPROACHING</div>
+
+    <div id="victory-screen" class="hidden">
+        <h1 class="victory-text">🛡️ VICTORY! QUEST COMPLETED 🏆</h1>
+    </div>
+
+    <div id="knight-container">
+        <img src="https://media.tenor.com/-AyjhtJQs3oAAAAj/knight-soul-knight-knight.gif" alt="Knight" class="sticker-gif" id="knight-img">
+        <div class="hp-bg knight-hp">
+            <div class="hp-fill" id="knight-hp-fill"></div>
+        </div>
+    </div>
+
+    <main id="quest-map">
+        <section class="level hero">
+            <h1 class="title">THE STICKER<br>KNIGHT</h1>
+            <p class="subtitle">SCROLL TO CONQUER</p>
+        </section>
+
+        <section class="level" data-monster="spider">
+            <div class="monster-wrap">
+                <div class="monster-sticker">
+                    <img src="https://cdnb.artstation.com/p/assets/images/images/002/445/803/original/airian-cong-spider-animation-2.gif?1461824305" alt="Spider" class="sticker-gif monster-img">
+                </div>
+                <div class="monster-info">
+                    <h3>FOREST CREEPER</h3>
+                    <div class="hp-bg">
+                        <div class="hp-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="level" data-monster="falcon">
+            <div class="monster-wrap">
+                <div class="monster-sticker">
+                    <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/15ba3c52-fae3-4469-b761-ff782a879bf8/dcsa6sq-478751f5-e56c-417a-a4d9-223438b3a252.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xNWJhM2M1Mi1mYWUzLTQ0NjktYjc2MS1mZjc4MmE4NzliZjgvZGNzYTZzcS00Nzg3NTFmNS1lNTZjLTQxN2EtYTRkOS0yMjM0MzhiM2EyNTIuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.DELn0DurnhMfHArYPYyB3ERls_DLB7V4i7B0mq40S6g"
+                        alt="Falcon" class="sticker-gif monster-img">
+                </div>
+                <div class="monster-info">
+                    <h3>STORM FALCON</h3>
+                    <div class="hp-bg">
+                        <div class="hp-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="level" data-monster="wraith">
+            <div class="monster-wrap">
+                <div class="monster-sticker">
+                    <img src="https://media.tenor.com/DUgwgAv-2JQAAAAj/fire-monster-fire.gif" alt="Wraith" class="sticker-gif monster-img">
+                </div>
+                <div class="monster-info">
+                    <h3>FLAME WRAITH</h3>
+                    <div class="hp-bg">
+                        <div class="hp-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="level boss-level" data-monster="dragon">
+            <div class="monster-wrap">
+                <div class="monster-sticker">
+                    <img src="https://i.pinimg.com/originals/47/8d/60/478d6057a2d9c2f01db4d8751d926498.gif" alt="Dragon" class="sticker-gif monster-img">
+                </div>
+                <div class="monster-info">
+                    <h3 class="boss-text">ANCIENT DRAGON</h3>
+                    <div class="hp-bg">
+                        <div class="hp-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
